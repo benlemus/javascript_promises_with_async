@@ -1,0 +1,53 @@
+/* DECK OF CARDS */
+
+#deck-of-cards-container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  height: 50vh;
+}
+
+#card-btn-container {
+  margin-bottom: 50px;
+}
+
+#card-btn-container button {
+  margin: 2px;
+}
+
+#card-container {
+  position: relative;
+  width: 200px;
+  height: 200px;
+}
+
+#card-container img {
+  position: absolute;
+}
+
+#new-deck-btn {
+  margin-top: 200px;
+}
+
+/* POKEMON */
+
+#pokemon-container {
+  text-align: center;
+}
+
+#pokemon-container button {
+  margin-bottom: 10px;
+}
+
+#pokemon-card-container {
+  display: flex;
+  justify-content: center;
+}
+
+.poke-card {
+  max-width: 200px;
+  margin: 5px;
+  border: 8px solid rgb(234, 238, 1);
+  border-radius: 10px;
+  background-color: aqua;
+}
